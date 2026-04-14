@@ -1,7 +1,7 @@
-## 文件位置：`jsonnet/Settings.libsonnet`
+## 文件位置：[`jsonnet/Settings.libsonnet`](https://github.com/luozikuan/kongshan-suying/blob/main/jsonnet/Settings.libsonnet)
 可以通过本皮肤工具栏第一个按键打开“浮动面板”，然后在浮动面板中点按“微调”直达 `jsonnet/Settings.libsonnet` 文件
 
-这是**普通用户唯一需要直接编辑的配置文件**。打开[文件](https://github.com/luozikuan/kongshan-suying/blob/main/jsonnet/Settings.libsonnet)根据注释修改配置项即可。
+这是**普通用户唯一需要直接编辑的配置文件**。打开文件根据注释修改配置项即可。
 
 ## 注意事项
 工具栏滑动区域有两个选项：26-左移  27-右移
