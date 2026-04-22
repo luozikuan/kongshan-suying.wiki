@@ -153,7 +153,7 @@ whenRimeOptionChanged: {
   optionName: 'ascii_mode',
   optionValue: true,
   action: { character: '.' },
-  swipeUp: { action: { character: ',' }, text: ',' },
+  swipeUp: { action: { character: ',' } },
 },
 ```
 
@@ -161,11 +161,11 @@ whenRimeOptionChanged: {
 
 ## whenRimeSchemaChanged — 响应输入方案切换
 
-切换到特定输入方案时，更新按键状态。需要提供 `rimeSchemaID` 或 `rimeSchemaName` 之一：
+切换到特定输入方案时，更新按键状态。可以提供 `rimeSchemaID` 或 `rimeSchemaName` 来指定目标方案（推荐使用 `rimeSchemaID`）：
 
 ```jsonnet
 whenRimeSchemaChanged: {
-  rimeSchemaID: 'double_pinyin_flypy',
-  text: '小鹤',
+  rimeSchemaID: 'double_pinyin_flypy', // 当切换为这个方案时
+  text: '小鹤',                        // 将 text 改为“小鹤”
 },
 ```
