@@ -15,7 +15,8 @@ jsonnet/
 │   ├── Colors.libsonnet    ← 所有颜色
 │   └── Fonts.libsonnet     ← 所有字号
 └── Styles/
-    └── BasicStyle.libsonnet ← 样式引擎（不建议轻易修改）
+    ├── BasicStyle.libsonnet ← 样式引擎（不建议轻易修改）
+    └── KeyboardLayout.libsonnet ← 布局引擎（不建议轻易修改）
 ```
 
 ## 构建
